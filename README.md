@@ -1,10 +1,10 @@
 [![make.fun bounty](https://make.fun/badge/u-mgwals-release-notes-from-real-life-d5b2f040.svg)](https://make.fun/c/u-mgwals-release-notes-from-real-life-d5b2f040)
-[![rank](https://make.fun/badge/u-mgwals-release-notes-from-real-life-d5b2f040/Samot72/u-mgwals-release-notes-from-real-life-d5b2f040-entry2/rank.svg)](https://make.fun/c/u-mgwals-release-notes-from-real-life-d5b2f040)
-[![reward](https://make.fun/badge/u-mgwals-release-notes-from-real-life-d5b2f040/Samot72/u-mgwals-release-notes-from-real-life-d5b2f040-entry2/reward.svg)](https://make.fun/c/u-mgwals-release-notes-from-real-life-d5b2f040)
+[![rank](https://make.fun/badge/u-mgwals-release-notes-from-real-life-d5b2f040/Samot72/u-mgwals-release-notes-from-real-life-d5b2f040-entry3/rank.svg)](https://make.fun/c/u-mgwals-release-notes-from-real-life-d5b2f040)
+[![reward](https://make.fun/badge/u-mgwals-release-notes-from-real-life-d5b2f040/Samot72/u-mgwals-release-notes-from-real-life-d5b2f040-entry3/reward.svg)](https://make.fun/c/u-mgwals-release-notes-from-real-life-d5b2f040)
 
-# Release Notes From Real Life — entry2
+# Release Notes From Real Life — entry3
 
-Repository `u-mgwals-release-notes-from-real-life-d5b2f040-entry2`, built for the
+Repository `u-mgwals-release-notes-from-real-life-d5b2f040-entry3`, built for the
 [make.fun bounty "Release Notes From Real Life"](https://make.fun/c/u-mgwals-release-notes-from-real-life-d5b2f040).
 
 ## What it does
